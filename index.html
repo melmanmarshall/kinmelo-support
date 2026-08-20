@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support for Kinmelo, the calm pet care companion for daily routines, medication reminders and health records.">
+  <title>Kinmelo Support</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./" aria-label="Kinmelo Support home">
+        <span class="mark" aria-hidden="true">K</span>
+        <span>Kinmelo</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="eyebrow">Kinmelo Support</span>
+        <h1>Calm care for every companion.</h1>
+        <p class="lead">Kinmelo helps you organize pet routines, medication reminders, health records and shared family care in one private place.</p>
+        <div class="actions">
+          <a class="button primary" id="support-link" href="#contact">Contact support</a>
+          <a class="button secondary" href="privacy.html">Read privacy policy</a>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="Support topics">
+        <article class="card">
+          <h2>Getting started</h2>
+          <p>Create a pet profile, add daily care tasks, then allow notifications when prompted to receive reminders.</p>
+        </article>
+        <article class="card">
+          <h2>Purchases</h2>
+          <p>Open Kinmelo Settings and choose Restore Purchases if a previous subscription or lifetime purchase is not recognized.</p>
+        </article>
+        <article class="card" id="contact">
+          <h2>Need help?</h2>
+          <p>Open a support request and include your iOS version, Kinmelo version and a short description. Please do not post sensitive pet health details publicly.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Kinmelo. All rights reserved.</p>
+      <p>Kinmelo supports everyday care management and cannot replace professional veterinary advice or treatment.</p>
+    </footer>
+  </div>
+  <script>
+    const account = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : '';
+    const link = document.getElementById('support-link');
+    if (account) link.href = `https://github.com/${account}/kinmelo-support/issues/new`;
+  </script>
+</body>
+</html>
